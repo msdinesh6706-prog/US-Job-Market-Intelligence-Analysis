@@ -19,7 +19,7 @@ An end-to-end data analytics project evaluating **742 US data-domain job posting
 ![Overview Dashboard](images/page1_overview.png)
 
 ### 2. Geographical Analysis
-![Geographical Analysis](images/page2_geographical_analysis.png)
+![Geographical Analysis](images/page2_geography.png)
 
 ### 3. Companies & Roles Breakdown
 ![Companies and Roles](images/page3_companies_roles.png)
@@ -28,7 +28,7 @@ An end-to-end data analytics project evaluating **742 US data-domain job posting
 ![Skill and Pay](images/page4_skill_pay.png)
 
 ### 5. Executive Insights & Strategy Recommendations
-![Executive Insights](images/page5_executive_insights.png)
+![Executive Insights](images/page5_kpi_card.png)
 
 ---
 
